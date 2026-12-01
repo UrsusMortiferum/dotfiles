@@ -4,8 +4,8 @@
 
 -- Set programs that you use
 terminal = "ghostty"
-editor = "nvim"
-browser = "helium"
+editor = "emacs"
+browser = "vivaldi"
 fileManager = "thunar"
 menu = "fuzzel"
 vpn = "protonvpn-app"
@@ -19,5 +19,5 @@ statusBar = "noctalia"
 
 hl.on("hyprland.start", function()
   hl.exec_cmd(statusBar)
-  hl.exec_cmd("protonvpn-app --start-minimized")
+  hl.exec_cmd(vpn)
 end)

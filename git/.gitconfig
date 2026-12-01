@@ -1,0 +1,14 @@
+[user]
+  email = yogurt861.noreply.codeberg.org
+  name = yogurt861
+  gpgSign = true
+[pull]
+  rebase = true
+[init]
+  defaultBranch = main
+[core]
+  editor = emacs
+[tag]
+  gpgSign = true
+[gpg]
+  program = gpg

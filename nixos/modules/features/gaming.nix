@@ -1,13 +1,16 @@
 { pkgs, ... }:
 {
+  # TODO: Clean-up this file. Do I need a gamescope?
   programs = {
     steam = {
       enable = true;
       gamescopeSession.enable = true;
       protontricks.enable = true;
-      # extraPackages = with pkgs; [
-      #   gamescope
-      # ];
+      extraPackages = with pkgs; [
+        hidapi # Dependency for Steam Controller
+        #   gamescope
+      ];
+      extest.enable = true; # Steam Controller mouse inputk
       extraCompatPackages = with pkgs; [
         proton-ge-bin
         # steamtinkerlaunch

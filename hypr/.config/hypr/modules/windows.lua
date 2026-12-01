@@ -20,10 +20,10 @@ hl.workspace_rule({
 	default = true,
 })
 
-hl.workspace_rule({
-	workspace = "9",
-	layout = "scrolling",
-})
+-- hl.workspace_rule({
+-- 	workspace = "9",
+-- 	layout = "scrolling",
+-- })
 
 -- Example window rules that are useful
 
