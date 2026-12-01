@@ -1,0 +1,30 @@
+#+title: Dotfiles
+
+My personal dotfiles, including setup of editor of choice ([[https://www.gnu.org/software/emacs/tour/][Emacs]], previously
+[[https://neovim.io/][Neovim]]), system ([[https://nixos.org/][NixOS]], potentially [[https://guix.gnu.org/][Guix System]][fn:1] in the future) and other
+apps/tooling I use or configure besides defaults.
+
+** Setup
+
+*** Stow - dotfiles management
+
+Below are sample commands I use to quickly set up dotfiles on a new machine. I
+may consider playing with [[https://www.gnu.org/software/make/][Make]] or [[https://just.systems][just]] to simplify things a bit.
+
+- Dry-run:
+  #+begin_src bash :results silent
+    stow -nv btop emacs fuzzel ghostty git hypr
+  #+end_src
+- Backup conflicts, if any: ~mv ~/.config/emacs/ ~/.config/emacs.bak~
+- Stow:
+  #+begin_src bash :results silent
+    stow btop emacs fuzzel ghostty git hypr
+  #+end_src
+
+* Footnotes
+
+[fn:1] I've been using NixOS for already a few years. Recently I stumbled upon
+Guix when exploring other GNU tooling. While it's not a perfect alternative, I
+find it interesting. Still it's something that would probably require much more
+work than NixOS. Especially considering licensing, smaller user group and state
+of mirrors.

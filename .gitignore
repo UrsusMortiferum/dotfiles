@@ -1,9 +1,8 @@
-.config/tmux/plugins
-.qmlls.ini
-*.qcow2
-result/
-result
-elpaca/
-eln-cache/
-auto-save-list/
-transient/
+# Tooling
+/.direnv/
+
+# Emacs - relying on no-littering.el
+*.elc
+/emacs/.config/emacs/elpaca/
+/emacs/.config/emacs/etc/
+/emacs/.config/emacs/var/
